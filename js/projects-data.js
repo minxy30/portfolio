@@ -231,17 +231,17 @@ window.PORTFOLIO_DATA = {
     "results": "Carrusel completo de seis diapositivas preparado para comunicación digital."
   },
   "foto-terror": {
-    "title": "Retrato conceptual",
-    "kind": "Fotografía · Exploración creativa",
-    "deck": "Caracterización y atmósfera",
-    "description": "Imagen conceptual que explora el contraste de iluminación, la expresividad del personaje y una atmósfera de terror.",
-    "role": "Trabajo visual aportado para el portafolio. La participación exacta en toma, iluminación y caracterización está pendiente de precisar.",
+    "title": "Retrato · Día de Muertos",
+    "kind": "Fotografía · Retrato",
+    "deck": "Fotografía sin edición ni retoque digital.",
+    "description": "Retrato de una persona caracterizada, tomado en una casa durante Día de Muertos. La imagen conserva el color y la iluminación registrados en cámara.",
+    "role": "Configuré la cámara y realicé la toma, definiendo el encuadre y la exposición. La fotografía se presenta sin edición posterior.",
     "type": "gallery",
     "images": [
       "assets/images/foto-terror.webp"
     ],
-    "tools": "Fotografía digital · Tratamiento visual",
-    "results": "Fotografía conceptual documentada."
+    "tools": "Fotografía digital",
+    "results": "Una fotografía sin edición ni retoque digital."
   },
   "copy-sm": {
     "title": "Parrillas y copies de marca",
@@ -425,11 +425,11 @@ window.PORTFOLIO_DATA = {
     "results": "Video completo disponible en YouTube."
   },
   "foto-halloween": {
-    "title": "Fotografía · Personajes de fantasía",
-    "kind": "Fotografía · Serie temática",
-    "deck": "Retratos y escenas en una sesión de caracterización",
-    "description": "Selección de seis fotografías de una serie temática de ocho archivos compartidos. Se priorizaron retratos, detalles y variedad compositiva.",
-    "role": "Material fotográfico facilitado por la autora. Se precisa confirmar las responsabilidades de captura, edición y dirección de la sesión para definir créditos públicos.",
+    "title": "Sesión en pareja · Día de Muertos",
+    "kind": "Fotografía · Sesión en pareja",
+    "deck": "Fotografía por encargo con caracterización de personajes de fantasía.",
+    "description": "Sesión fotográfica solicitada por una pareja para Día de Muertos. Las fotografías muestran su caracterización y la ambientación del espacio como parte del recuerdo de la celebración.",
+    "role": "Realicé la toma de fotografías con una Canon EOS Rebel SL3 y lente de kit, además de la edición de las imágenes en Adobe Lightroom y Photoshop.",
     "type": "gallery",
     "aspect": "portrait",
     "images": [
@@ -440,8 +440,8 @@ window.PORTFOLIO_DATA = {
       "assets/images/fotografia-halloween-05.webp",
       "assets/images/fotografia-halloween-06.webp"
     ],
-    "tools": "Fotografía digital",
-    "results": "Selección visual de seis fotografías; métricas no aplicables."
+    "tools": "Canon EOS Rebel SL3 · Lente de kit · Adobe Lightroom · Adobe Photoshop",
+    "results": "Selección de seis fotografías de la sesión en pareja."
   },
   "p02": {
     "title": "Expo Invierte",
